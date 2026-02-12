@@ -1,0 +1,3 @@
+#dx .t { width: 166px }
+#nodx { width: 160px; border: 1px red dotted }
+#dxruler { display: none; border-bottom: 1px solid green; width: 166px; }

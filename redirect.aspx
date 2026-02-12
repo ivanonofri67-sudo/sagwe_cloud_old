@@ -1,0 +1,23 @@
+﻿<%@ Page Language="VB" AutoEventWireup="false" CodeFile="redirect.aspx.vb" Inherits="Default2" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<% 
+    
+    Dim target As String = Trim(Request.QueryString("target"))
+    Dim link As String = Replace(Replace(Trim(Request.QueryString("link")), "~", "&"), "|", "?")
+    If target = "" Then
+     %>
+<script language="javascript"> location = '<% =link %>';</script>
+    <%       
+    Else
+    %>
+<script language="javascript"> <% =target %>.location = '<% =link %>';</script>
+    <%
+    End If
+%>
+<body>
+
+</body>
+</html>

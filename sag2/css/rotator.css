@@ -1,0 +1,151 @@
+/* CODICE PER IL BOX PRODOTTI SCORREVOLI*/
+/* Rotator Styles */
+#rotator {
+	color:#FFFF00;
+	position:relative;
+	margin:0;
+	height: 226px;
+	}
+/* Tabs */
+ul.ui-tabs-nav, li.ui-tabs-nav-item, li.ui-tabs-nav-item a:link, li.ui-tabs-nav-item a:visited {
+	margin:0;
+	padding:0;
+	border:0;
+	outline:0;;
+	text-decoration:none;
+	font-size:11px;
+	list-style:none;
+	float:left;
+}
+
+ul.ui-tabs-nav {
+	position:absolute;
+	bottom:0px;
+	left:0;
+	z-index:1;
+	width:100%;
+	background:#FFF url("../images/rotator_btBG.jpg") repeat-x;
+	border-top:1px solid #FFF;
+}
+
+/* Non-Selected Tabs */
+li.ui-tabs-nav-item a:link,
+li.ui-tabs-nav-item a:visited {	
+	font-size: 11px;
+	color:#000;
+	background:#FFF url("../images/rotator_btBG.jpg") repeat-x; 
+	height: 32px;
+}
+
+/* Hovered Tab */
+#rotator .ui-tabs-nav-item a:hover,
+#rotator .ui-tabs-nav-item a:active {
+	/*background:#8ea52b;*/
+	background:#FFF url("../images/rotator_btBGlink.jpg") repeat-x; 
+	color:#000; 
+}
+
+#rotator .ui-tabs-nav-item a span {
+	float:left; 
+	padding:1em; 
+	cursor:pointer;
+}
+
+/* Active Tab */
+#rotator .ui-tabs-selected a:link,
+#rotator .ui-tabs-selected a:visited,
+#rotator .ui-tabs-selected a:hover,
+#rotator .ui-tabs-selected a:active {
+	background:#8ea52b;
+	background:#FFF url("../images/rotator_btBGlink.jpg") repeat-x; 
+	color:#fff;
+}
+
+/* Content Panels */
+#rotator .ui-tabs-panel {
+	clear:left;
+	
+	
+}
+
+#rotator .ui-tabs-hide {
+	display:none;
+}
+
+/* mio codice #rotator*/
+#boxprod {
+	width:621px; 
+	border:1px solid #CCC;
+	padding: 1px;
+	margin:0;
+	position:relative;
+	background:url("../images/rotator_boxBG.jpg") no-repeat 1px 1px;
+	}
+
+ .box_offerta {
+height : 193px;
+
+}
+.fotoprodotto{
+position:absolute;
+left: 15px;
+top: 15px;
+width: 160px;
+height: 160px;
+border: 1px solid #cccccc;
+background-color:#FFFFFF;
+z-index: 1;
+}
+.tagprod{
+position: absolute;
+left: 12px;
+top: 12px;
+z-index: 2;
+}
+.informations{
+position: absolute;
+left: 190px;
+top: 13px;
+width: 430px;
+}
+#boxprod h1{
+font-size: 18px;
+line-height: 16px;
+color: #FFFF00;
+}
+#boxprod p{
+font-size: 12px;
+}
+#boxprod .price{
+position: absolute;
+left: 190px;
+top: 145px;
+}
+#boxprod .price img{
+	/*float: left;*/
+	border: none;
+	display: inline;
+}
+
+#boxprod .scheda, .chart{
+position: absolute;
+top: 150px;
+}
+/* #boxprod .scheda{left: 396px;} */
+#boxprod .scheda{left: 430px;}
+#boxprod .chart{left: 515px;}
+#boxprod .scheda img, .chart img{
+	float: left;
+	padding-left: 5px;
+}
+#boxprod .scheda a, .chart a{
+color:#FFFFFF;
+font-size: 11px;
+float:left;
+margin-top: 8px;
+text-decoration:none;
+}
+#boxprod .scheda a:hover, .chart a:hover{
+text-decoration:underline;
+}
+/* FINE CODICE BOX */

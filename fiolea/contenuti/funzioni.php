@@ -1,0 +1,19 @@
+<?php
+
+
+	function  lingua ($valore, $lingua)
+		{
+			$titolo=explode("§§§",$valore);
+			echo $titolo[$lingua];
+		}
+
+
+	function  val_lingua ($valore, $lingua)
+		{
+			$titolo=explode("§§§",$valore);
+			return $titolo[$lingua];
+		}
+
+
+
+?>

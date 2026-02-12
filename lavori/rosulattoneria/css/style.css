@@ -1,0 +1,346 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #333333;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+
+input, textarea{
+	padding:9px;
+	width:310px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #333333;
+}
+
+a {
+	font-size: 11px;
+	color: #008fd5;
+}
+a:link {
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+	color: #008fd5;
+}
+a:hover {
+	text-decoration: underline;
+	color: #008fd5;
+}
+a:active {
+	text-decoration: none;
+	color: #008fd5;
+}
+
+#top {
+	background:#c49665;
+	position:relative;
+	width:100%;
+	height:22px;
+	margin: 0 auto;
+}
+
+#menu {
+	margin:0 auto;
+	position:relative;
+	width:890px;
+	height:217px;
+	background:url(../img/menu1.jpg) no-repeat;
+}
+#menu #m1{
+	position:absolute;
+	top:106px;
+	left:390px;
+	width:93px;
+	height:27px;
+}
+#menu #m1 a{
+	position:absolute;
+	top:0px;
+	left:0px;
+	width:93px;
+	height:27px;
+}
+
+#banner {
+	margin:0 auto;
+	position:relative;
+	width:890px;
+	height:509px;
+	background:url(../img/banner.jpg) no-repeat;
+}
+
+#sott_ban{	
+	margin:0 auto;
+	position:relative;
+	background:url(../img/sot_bann.jpg) no-repeat;
+	width:890px;
+	height:84px;
+}
+#sott_ban #i{
+	position:absolute;
+	top:2px;
+	left:484px;
+	width:auto;
+	height:auto;
+}
+
+#centro {
+	margin:0 auto;
+	position:relative;
+	background:url(../img/bg_centro.jpg) repeat-y;
+	width:890px;
+	height:970px;;
+}
+#centro #box{
+	position:absolute;
+	top:480px;
+	left:610px;
+	width:245px;
+	height:235px;
+	background:url(../img/box.jpg) no-repeat;
+}
+#centro #box #t{
+	position:absolute;
+	top:31px;
+	left:23px;
+	width:180px;
+	height:auto;
+}
+#centro #cont{
+	position:absolute;
+	top:60px;
+	left:59px;
+	width:330px;
+	height:609px;
+	background:url(../img/cont.jpg) no-repeat;
+}
+#centro #reca{
+	position:absolute;
+	top:58px;
+	left:49px;
+	width:367px;
+	height:624px;
+	background:url(../img/reca.jpg) no-repeat;
+}
+#centro #reca #f{
+	position:absolute;
+	top:376px;
+	right:27px;
+	width:223px;
+	height:37px;
+}
+#centro #reca #f a{
+	position:absolute;
+	top:0x;
+	right:0px;
+	width:223px;
+	height:37px;
+}
+#centro #map{
+	position:absolute;
+	top:140px;
+	left:79px;
+	width:368px;
+	height:440px;
+	border:solid #f3f3f3 4px;
+}
+#centro #comerag{
+	position:absolute;
+	top:140px;
+	right:39px;
+	width:363px;
+	height:543px;
+	background:url(../img/comerag.jpg) no-repeat;
+}
+#centro #comerag #l{
+	position:absolute;
+	top:361px;
+	right:33px;
+	width:300px;
+	height:97px;
+}
+#centro #comerag #l a{
+	position:absolute;
+	top:0px;
+	right:0px;
+	width:300px;
+	height:97px;
+}
+#centro #comerag #t{
+	position:absolute;
+	top:125px;
+	right:62px;
+	width:250px;
+	height:auto;
+}
+#centro #azienda{
+	position:absolute;
+	top:33px;
+	left:52px;
+	background:url(../img/azienda.jpg) no-repeat;
+	width:427px;
+	height:255px;
+}
+#centro #azienda #t{
+	position:absolute;
+	top:102px;
+	left:20px;
+	width:380px;
+	height:auto;
+}
+#centro #rame{
+	position:absolute;
+	top:363px;
+	left:52px;
+	background:url(../img/rame.jpg) no-repeat;
+	width:288px;
+	height:456px;
+}
+
+#centro #rame #t{
+	position:absolute;
+	top:123px;
+	left:31px;
+	width:220px;
+	height:auto;
+}
+
+#centro #servizi{
+	position:absolute;
+	top:33px;
+	right:52px;
+	background:url(../img/servizi.jpg) no-repeat;
+	width:231px;
+	height:391px;
+}
+#centro #servizi #listato{
+	position:absolute;
+	top:103px;
+	right:-11px;
+	width:170px;
+	height:auto;
+	padding:0px;
+}
+#centro #servizi #listato ul{
+	width:170px;
+	padding:0px;
+}
+#centro #servizi #listato li{
+	list-style-image:url(../img/list.gif);
+	height:30px;
+}
+#centro #lavori{
+	position:absolute;
+	top:613px;
+	right:242px;
+	background:url(../img/inostrilavori.jpg) no-repeat;
+	width:226px;
+	height:68px;
+}
+#centro #gal{
+	position:absolute;
+	top:713px;
+	right:51px;
+	background:url(../img/gal.jpg) no-repeat;
+	width:400px;
+	height:237px;
+}
+#centro #gal #g{
+	position:absolute;
+	top:8px;
+	left:8px;
+	width:85px;
+	height:62px;
+}
+#centro #gal #g a{
+	position:absolute;
+	top:0px;
+	left:0px;
+	width:85px;
+	height:62px;
+}
+#centro #bottone{
+	position:absolute;
+	top:440px;
+	right:55px;
+	width:219px;
+	height:126px;
+}
+#centro #dovesiamo{
+	position:absolute;
+	top:40px;
+	left:80px;
+	width:126px;
+	height:58px;
+	background:url(../img/dovesiamo.jpg) no-repeat;
+}
+#centro #bottone a{
+	position:absolute;
+	top:0px;
+	right:0px;
+	width:219px;
+	height:126px;
+	background:url(../img/contattaci.jpg) no-repeat;
+}
+#centro #bottone a:hover{
+	position:absolute;
+	top:0px;
+	right:0px;
+	width:219px;
+	height:126px;
+	background:url(../img/contattaci_bn.jpg) no-repeat;
+}
+
+#sott{
+	margin:0 auto;
+	position:relative;
+	background:url(../img/sott.jpg) no-repeat;
+	width:890px;
+	height:100px;
+}
+
+#footer {
+	margin:0 auto;
+	position:relative;
+	background:#6e6e6e;
+	width:100%;
+	height:113px;
+}
+
+#footer #c{
+	margin: 0 auto;
+	position:relative;
+	width:890px;
+	height:100px;
+}
+#footer #c #m{
+	position:absolute;
+	top:10px;
+	left:20px;
+	width:auto;
+	height:auto;
+}
+#footer #c #m a{
+	color:#FFFFFF;
+}
+#footer #c #p{
+	position:absolute;
+	top:10px;
+	right:20px;
+	width:auto;
+	height:auto;
+}
+#footer #c #p a{
+	color:#98bcfe;
+}
+#obb1 { display:none; color:#990000 }
+#obb2 { display:none; color:#990000 }
+#obb3 { display:none; color:#990000 }
+#obb4 { display:none; color:#990000 }

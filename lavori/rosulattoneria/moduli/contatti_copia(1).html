@@ -1,0 +1,104 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Veglia lattoneria roma contattaci usando il form</title>
+<meta name="description" content="Richiedi maggiori info per quanto riguarda le lavorazioni in Rame" />
+<link rel="stylesheet" type="text/css" href="../css/style.css">
+<script type="text/javascript" src="../js/jquery.js"></script>
+<script language="javascript">
+	function controlla(){
+		var nome = document.getElementById("nome").value;
+		var cognome = document.getElementById("cognome").value;
+		var email = document.getElementById("email").value;
+		var mess = document.getElementById("mess").value;
+		
+		var error = 0;
+		if(nome == ""){
+			$("#obb1").show("slow");
+			error = 1;
+		}else{ $("#obb1").hide("slow"); }
+		if(cognome == ""){
+			$("#obb2").show("slow");
+			error = 1;
+		}else{ $("#obb2").hide("slow"); }
+		if(email == ""){
+			$("#obb3").show("slow");
+			error = 1;
+		}else{ $("#obb3").hide("slow"); }
+		if(mess == ""){
+			$("#obb4").show("slow");
+			error = 1;
+		}else{ $("#obb4").hide("slow"); }
+		
+		if(error == 0) {
+		document.__form.submit();
+		}
+		
+	}
+</script>
+</head>
+<body>
+
+<div id="top"></div>
+
+<div id="menu" style="background:url('../img/menu4.jpg') no-repeat;">
+	<div id="m1"><a href="../index.html"></a></div>
+    <div id="m1" style="left:508px;"><a href="../servizi.html"></a></div>
+    <div id="m1" style="left:628px;"><a href="../location.html"></a></div>
+    <div id="m1" style="left:763px;"><a href="contatti_copia(1).html"></a></div>
+</div>
+
+<div id="banner"></div>
+
+<div id="sott_ban"><div id="i"></div>
+</div>
+
+<div id="centro" style="height:750px;">
+	<div id="reca"><div id="f"><a href="mailto:info@veglialattoneriaedile.it"></a></div>
+	</div>
+	<div id="cont">
+        <form name="__form" action="../index.php" method="post">
+    <input type="hidden" name="_area" value="_mail" />
+   	  <div style="padding-top:70px;">Inviaci una mail per richiedere maggiori 
+		informazioni</div>
+        <div style="padding-top:20px;">Nome *</div>
+        <div><input type="text" name="nome" id="nome" /></div>
+        <div id="obb1">Campo obbligatorio</div>
+        <div style="padding-top:20px;">Cognome *</div>
+        <div><input type="text" name="cognome" id="cognome" /></div>
+        <div id="obb2">Campo obbligatorio</div>
+        <div style="padding-top:20px;">email *</div>
+        <div><input type="text" name="email" id="email" /></div>
+        <div id="obb3">Campo obbligatorio</div>
+        <div style="padding-top:20px;">Telefono </div>
+        <div><input type="text" name="telefono" id="telefono" /></div>
+		<div style="padding-top:20px;"><textarea name="mess" id="mess" rows="6"></textarea></div>
+        <div id="obb4">Inserire il corpo della mail</div>
+        <div style="text-align:right; padding-top:20px;"><a href="javascript:controlla()"><img src="../img/invia.jpg" border="0"  rel="nofollow" /></a></div>
+      </form>
+          </div>
+  </div>
+    
+    </div>
+
+
+<div id="sott"></div>
+
+<div id="footer">
+	<div id="c">
+    	<div id="m" style="color:#FFFFFF; top:42px;">Rubi lattoneria<br />
+   	  		<br />P.I. xxx</div>
+    	<div id="m">
+       	  <a href="../index.html">AZIENDA</a>
+            <span style="padding-left:20px;"><a href="../servizi.html">
+			SERVIZI</a></span>
+            <span style="padding-left:20px;"><a href="../location.html">
+			LOCATION</a></span>
+            <span style="padding-left:20px;"><a href="contatti_copia(1).html">
+			CONTATTI</a></span>
+        </div>
+	</div>
+</div>
+</body>
+</html>

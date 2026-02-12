@@ -1,0 +1,59 @@
+    /* CSS */
+     
+    body {  margin: 0px; }
+    a, a img { text-decoration: none; color: black; border: 0px; }
+    
+    
+    #margine { margin: 15px; }
+    #posizione { width: 960px; margin: 0px auto;  text-align: left; }
+    #fondopagina2, #fondopagina1 { float: left; width: 100%;  }
+       
+    #header {  overflow: hidden; color: black; }
+    #menu { margin-left: 20px; width: 100%; height: 35px;  line-height: 35px;  }
+    #sidebar { float: left; display: inline; width: 25%; overflow:hidden;  color: black;  font-size: 0.9em; clear : left; }
+    #sidebar_dx { float: right; display: inline; width: 42%; overflow:hidden;  color: black;  font-size: 0.9em; clear : left; }
+	
+	#corpo {  color: black; margin: auto; width: 75%; overflow:hidden;  }
+	#corpo_sx {  color: black;  float: left; width: 80%; overflow:hidden; margin: 30px 10%; text-align: justify; }
+
+/*-------------  MENU ALTO ------------------- */
+	#menualto { background: black; line-height: 35px; overflow: hidden;  }
+	#menualto a { height: 35px;  color: white; padding: 10px 30px; border-right: 3px solid #555;  }
+	
+	.img_home { width: 24%;} 
+
+    
+    #header { padding: 0 1%;}
+    #footer {  height: 200px; width: 900px;}
+	
+    #gruppo { font-size: 25px; width: 380px; line-height: 35px; }
+    
+    .fl_sotto { float: left; }
+    .fl { float: left; } 
+    .fr { float: right; } 
+    
+    a.bottonelaterale, a.bottonelateralex, a.bottonelaterale2 {display: block; overflow:hidden;  }
+    
+    #margine table { width: 100% !important;}
+    
+    p { margin: 0px; line-height: 22px; margin-top: 0px;}
+    
+    #spazio { margin-left: 15px; float:left; width: 670px; }
+    #footer { width: 100%; margin: 0 auto;  padding-top: 20px;}
+    #contfooter { float: left; display: inline;   width: 100%;  }
+
+
+    font.voce {font-size: 16px; color: white; font-weight: bold; text-transform: uppercase; }
+    font.conteggio_cat{ display: none;}                
+    
+    input.mail, textarea.mail {width: 400px;}
+    input.mail { height: 35px; }
+    input.bott_lungo { width: 80%; margin-left: 120px; }
+    
+    th {  font-size: 14px; padding: 2px 9px;}
+    
+    a.red { background: red; padding: 4px; margin: 2px; }
+    a.gri { background: #aaa; padding: 4px; margin: 2px; }
+    
+  form.login1, input.login1   { line-height: 17px;}
+    

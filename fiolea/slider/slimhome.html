@@ -1,0 +1,70 @@
+﻿
+    
+<link href="slider/slimhome.css" rel="stylesheet" />
+<script type="text/javascript">
+
+
+
+    var slidecount = 1;
+
+        $(document).ready(function () {
+
+            $("#menu_alto").css("display", "none");
+            $("#logoimg").css("display", "none");
+            
+            animateslider("+");
+            setInterval(function () { animateslider("+"); }, 10000);
+
+            menunav_click(1);
+        });
+
+        function animateslider(opz) {
+
+            $("#slidertxt" + slidecount).css("display", "none");
+            $("#slidertxt" + slidecount).css("top", "100px");
+            $("#slider" + slidecount).fadeOut(1000, "linear");
+            if (opz == "+") { slidecount++; }  else { slidecount--; }
+            if (slidecount == -1) { slidecount = 4}
+            if (slidecount == 5) { slidecount = 1; }
+            $("#slider" + slidecount).fadeIn(1000, "linear", function () {
+                $("#slidertxt" + slidecount).fadeIn({ queue: false, duration: 'slow' });
+                $("#slidertxt" + slidecount).animate({ top: "+=50px" }, 1500);
+            });
+
+
+        }
+</script>
+<div id="slider" style="position: absolute; top: 45px;height: 630px; width: 100%;left:0px;">
+        <div id="slider2" style="display:none; position:absolute;height: 100%; width: 100%;background-size: cover; background-image: url('slider/images/bg2.jpg'); background-repeat: no-repeat;">
+            <div id="slidertxt2" style="display:none; position: absolute;top: 100px; left:350px;"><img src="slider/images/slidetxt1.png" /></div>
+        </div>
+        <div id="slider3" style="display:none; position: absolute;height: 100%; width: 100%;background-size: cover; background-image: url('slider/images/bg3.jpg'); background-repeat: no-repeat;">
+            <div id="slidertxt3" style="display:none; position: absolute;top: 100px; left:350px;"><img src="slider/images/slidetxt2.png" /></div>
+        </div>
+        <div id="slider4" style="display:none; position: absolute;height: 100%; width: 100%;background-size: cover; background-image: url('slider/images/bg4.jpg'); background-repeat: no-repeat;">
+            <div id="slidertxt4" style="display:none; position: absolute;top: 100px; left:350px;"><img src="slider/images/slidetxt3.png" /></div>
+        </div>
+        <div id="slider1" style="display:none; position: absolute;height: 100%; width: 100%;background-size: cover; background-image: url('slider/images/bg1.jpg'); background-repeat: no-repeat;">
+            <div id="slidertxt1" style="display:none; position: absolute;top: 100px; left:350px;"><img src="slider/images/slidetxt4.png" /></div>
+        </div>
+        <div id="sliderarrowsx" onclick="animateslider('-');" style="position: absolute;top: 300px; left:20px; height: 32px; width: 32px; background-image: url('slider/images/arrowsx.gif'); background-repeat: no-repeat; cursor: pointer"></div>
+        <div id="sliderarrowdx" onclick="animateslider('+');" style="position: absolute;top: 300px; right:20px; height: 32px; width: 32px; background-image: url('slider/images/arrowdx.gif'); background-repeat: no-repeat; cursor: pointer"></div>
+        <div style="position: absolute;bottom: 0px; right:40px; left:100px; height: 50px; background-color:black;opacity:0.3"></div>
+        <div style="position: absolute;bottom: 20px; left:110px; font-family: Arial; font-size: large; color: #FFFFFF;">Benvenuto su Olio Fiolea</div>
+        <div style="position: absolute;bottom: 20px; right:150px; font-family: Arial; font-size: large; color: #FFFFFF;">Visita la nostra pagina</div>
+        <div class="tastofacebook" onclick="location.href = 'https://www.facebook.com/Olio-Fiolea-1718952701706468/';"></div>
+
+
+    </div>
+<div class="menunavtastodivtoptrasp"></div>
+<div class="menunavtastodivtop">
+    <div class="menunavtastodiv">
+        <div id="menunavtasto1" class="menunavtasto" style="width: 100px;" onclick="location.href = 'index.php?grp=2';">OLIO</div>
+        <div id="menunavtasto3" class="menunavtasto" style="width: 100px;" onclick="location.href = 'index.php?grp=3';">ANTIPASTI</div>
+        <div id="menunavtasto4" class="menunavtasto" style="width: 100px;" onclick="location.href = 'index.php?grp=4';">ITTICO</div>
+        <div id="menunavtasto5" class="menunavtasto" style="width: 100px;" onclick="location.href = 'index.php?grp=5';">CAFFE'</div>
+        <div id="menunavtasto5" class="menunavtasto" style="width: 200px;" onclick="location.href = 'index.php?grp=6';">CONFEZIONI ASSAGGIO</div>
+    </div>
+</div>
+<div style="position: absolute; top: 40px; left:50px;"><a href="index.php"><img id="logoimg" src="layout/immagini/logo.png" style="float: left;"></a></div>
+

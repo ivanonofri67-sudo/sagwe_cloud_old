@@ -1,0 +1,685 @@
+﻿/* DEFAULTS
+----------------------------------------------------------*/
+
+body   
+{
+    background: #b6b7bc;
+    font-size: .80em;
+    font-family: "Helvetica Neue", "Lucida Grande", "Segoe UI", Arial, Helvetica, Verdana, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    color: #696969;
+}
+
+a:link, a:visited
+{
+    color: #034af3;
+}
+
+a:hover
+{
+    color: #1d60ff;
+    text-decoration: none;
+}
+
+a:active
+{
+    color: #034af3;
+}
+
+p
+{
+    margin-bottom: 10px;
+    line-height: 1.6em;
+}
+
+/* HEADINGS   
+----------------------------------------------------------*/
+
+h1, h2, h3, h4, h5, h6
+{
+    font-size: 1.5em;
+    color: #666666;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+h1
+{
+    font-size: 1.6em;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+h2
+{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+h3
+{
+    font-size: 1.2em;
+}
+
+h4
+{
+    font-size: 1.1em;
+}
+
+h5, h6
+{
+    font-size: 1em;
+}
+
+/* this rule styles <h1> and <h2> tags that are the 
+first child of the left and right table columns */
+.rightColumn > h1, .rightColumn > h2, .leftColumn > h1, .leftColumn > h2
+{
+    margin-top: 0px;
+}
+/* PRIMARY LAYOUT ELEMENTS   
+----------------------------------------------------------*/
+.page
+{
+    width: 960px;
+    background-color: #fff;
+    margin: 20px auto 0px auto;
+    border: 1px solid #496077;
+}
+
+.header
+{
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    background: #4b6c9e;
+    width: 100%;
+    height: 60px;
+}
+
+.header h1
+{
+    font-weight: 700;
+    margin: 0px;
+    padding: 0px 0px 0px 20px;
+    color: #f9f9f9;
+    border: none;
+    line-height: 2em;
+    font-size: 2em;
+}
+
+.main
+{
+    padding: 0px 0px;
+    margin: 2px 2px 2px 2px;
+    min-height: 570px;
+    position: relative;
+}
+
+.leftCol
+{
+    padding: 6px 0px;
+    margin: 12px 8px 8px 8px;
+    width: 200px;
+    min-height: 200px;
+}
+
+.footer
+{
+    color: #4e5766;
+    padding: 8px 0px 0px 0px;
+    margin: 0px auto;
+    text-align: center;
+    line-height: normal;
+}
+/* MISC  
+----------------------------------------------------------*/
+
+.clear
+{
+    clear: both;
+    position: relative;
+    background-color: #FFFFFF;
+    height: 400px;
+    top: 11px;
+    left: 0px;
+}
+
+.title
+{
+    display: block;
+    float: left;
+    text-align: left;
+    width: auto;
+}
+
+.loginDisplay
+{
+    font-size: 1.1em;
+    display: none;
+    text-align: right;
+    padding: 10px;
+    color: White;
+}
+
+.loginDisplay a:link
+{
+    color: white;
+}
+
+.loginDisplay a:visited
+{
+    color: white;
+}
+
+.loginDisplay a:hover
+{
+    color: white;
+}
+
+.failureNotification
+{
+    font-size: 1.2em;
+    color: Red;
+}
+
+.bold
+{
+    font-weight: bold;
+}
+
+.submitButton
+{
+    text-align: right;
+    padding-right: 10px;
+}
+
+/* TAB MENU   
+----------------------------------------------------------*/
+
+#hideSkiplink
+{
+    background-color: #FFFFFF;
+    width: 160px;
+    float: left;
+
+}
+.menu
+{
+    padding: 4px 0px 4px 8px; 
+}
+
+.menusub
+{
+    background-color: #465c71;
+    border: 1px #4e667d solid;
+    color: #dde4ec;
+    display: block;
+    line-height: 1.35em;
+    padding: 4px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor:pointer;
+}
+.menusub:hover
+{
+    background-color: #bfcbd6;
+    color: #465c71;
+    text-decoration: none;
+}
+.menusubsel
+{
+    background-color: #bfcbd6;
+    color: #465c71;
+    text-decoration: none;
+}
+
+div.menu1
+{
+    padding: 4px 0px 4px 8px;
+}
+
+div.menu1 ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+}
+
+div.menu1 ul li a, div.menu1 ul li a:visited
+{
+    background-color: #465c71;
+    border: 1px #4e667d solid;
+    color: #dde4ec;
+    display: block;
+    line-height: 1.35em;
+    padding: 4px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu1 ul li a:hover
+{
+    background-color: #bfcbd6;
+    color: #465c71;
+    text-decoration: none;
+}
+
+
+div.menu1 ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+
+/* Controli   
+----------------------------------------------------------*/
+
+#listaclienti
+{
+    left: 170px;
+    top: 22px;
+    width: 160px;
+    height: 128px;
+    border: 1px solid #003366;
+    float: left;
+    overflow: auto;
+    position: absolute;
+}
+
+.listaclili
+{
+    background-color: #99CC00;
+    border: 1px solid #FFFFFF;
+    color: #000000;
+    display: block;
+    padding: 1px 1px;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.listaclili:hover
+{
+    background-color: #006600;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.listaclilisel
+{
+    background-color: #66FFFF;
+    color: #000099;
+    text-decoration: none;
+}
+
+#divanagrafica
+{
+    left: 330px;
+    top: 33px;
+    width: 627px;
+    height: 117px;
+    border: 1px solid #003366;
+    overflow: hidden;
+    position: absolute;
+    display: block;
+}
+
+#divanagraficatit
+{
+    left: 330px;
+    top: 0px;
+    width: 627px;
+    height: 33px;
+    border: 1px solid #003366;
+    overflow: hidden;
+    position: absolute;   
+}
+
+#divFR
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 155px;
+    left: 0px;
+    width: 478px;
+    height: 387px;
+    float: left; 
+
+}
+
+#divFRfor
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 155px;
+    left: 0px;
+    width: 478px;
+    height: 377px;
+    float: left; 
+
+}
+#diveditordini
+{
+    background-color: #ffffff;
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: auto;
+    top: 155px;
+    left: 475px;
+    width: 477px;
+    height: 387px;  
+    display:none;
+    
+}
+#divtabdaav
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: auto;
+    top: 155px;
+    left: 480px;
+    width: 477px;
+    height: 387px;
+    float: left;
+}
+#diveditdaav
+{
+    background-color: #ffffff;
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: auto;
+    top: 155px;
+    left: 0px;
+    width: 477px;
+    height: 387px;  
+    display:none;
+}
+#diveditforni
+{
+    background-color: #ffffff;
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: auto;
+    top: 155px;
+    left: 475px;
+    width: 477px;
+    height: 387px;   
+   
+}
+#divbanca
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 0px;
+    left: 170px;
+    width: 478px;
+    height: 542px;
+    
+
+}
+#diveditbanca
+{
+    background-color: #ffffff;
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: auto;
+    top: 0px;
+    left: 650px;
+    width: 302px;
+    height: 542px;   
+   
+}
+#divmaga
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 0px;
+    left: 170px;
+    width: 780px;
+    height: 340px;
+
+}
+
+#diveditmaga
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 342px;
+    left: 170px;
+    width: 780px;
+    height: 200px;
+
+}
+#divfina
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 0px;
+    left: 170px;
+    width: 780px;
+    height: 340px;
+
+}
+#diveditfina
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 342px;
+    left: 170px;
+    width: 780px;
+    height: 200px;
+
+}
+#divreport
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 0px;
+    left: 170px;
+    width: 780px;
+    height: 440px;
+
+}
+#divreport1
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 0px;
+    left: 170px;
+    width: 390px;
+    height: 440px;
+
+}
+#divreport2
+{
+    border: 1px solid #003366;
+    position: absolute;
+    overflow: hidden;
+    top: 0px;
+    left: 560px;
+    width: 390px;
+    height: 440px;
+
+}
+.gridaav 
+{
+    cursor:pointer;
+    margin: 0; 
+    padding: 0;
+}
+
+.gridaav:hover 
+{
+    background-color: #006600;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.gridaavsel 
+{
+    background-color: #66FFFF;
+    color: #000099;
+    text-decoration: none;
+}
+
+.gridaavmark
+{
+    background-color: #FFCC66; 
+    color: #000000;
+    text-decoration: none;
+}
+.griredmark
+{
+    background-color: #cc0000; 
+    color: #000000;
+    text-decoration: none;
+}
+.grigreenmark
+{
+    background-color: #99ff99; 
+    color: #000000;
+    text-decoration: none;
+}
+.tastocartella
+{
+border: 1px solid #808080; 
+background-color: #99CC00; 
+color: #000000;
+position: relative; 
+width: 100px; 
+height: 20px; 
+float: left;
+cursor:pointer; 
+text-align: center;
+}
+
+.tastocartella:hover
+{
+    background-color: #006600;
+    color: #FFFFFF;
+    text-decoration: none;
+
+}
+
+.tastocartellasel
+
+{
+border: 1px solid #C0C0C0; 
+background-color:Green;
+color:Black;
+
+}
+.tastored
+{
+border: 1px solid #808080; 
+background-color: #FF6600; 
+color: #000000;
+position: relative; 
+width: 100px; 
+height: 20px; 
+float: left;
+cursor:pointer; 
+text-align: center;
+}
+
+.tastored:hover
+{
+    background-color: #800000;
+    color: #FFFFFF;
+    text-decoration: none;
+
+}
+.divgrigio
+{
+border: 1px solid #FFFFFF; 
+position:absolute; 
+background-color:#C0C0C0;
+color:#000000; 
+top:0px; 
+left:0px; 
+width:469px; 
+height:20px;
+text-align: left; 
+text-indent: 5px;
+}
+
+.DVTXimpu
+{
+border: 1px solid #808080; 
+position:absolute; 
+height:22px; 
+background-color: #CCCCCC; 
+color: #000000; 
+text-indent: 3px;
+vertical-align: top;
+}
+
+.DVTXimpusub
+{
+position:absolute; 
+text-align: right;
+top:0px;
+
+}
+
+.TTconfsino
+{
+position: absolute; 
+width:30px; 
+height:20px; 
+cursor: pointer; 
+text-align: center; 
+color: #000000;
+}
+
+.TTconfsino:hover 
+{
+background-color: #00FFFF; 
+}
+
+.grifatddt 
+{
+    cursor:pointer;
+    margin: 0; 
+    padding: 0;
+    font-size: small;
+}
+
+.grifatddt:hover
+{
+    background-color: #006600;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.grifatddtsel 
+{
+    background-color: #66FFFF;
+    color: #000099;
+    text-decoration: none;
+}
+
+.rpbilaordtit
+{
+cursor: pointer;
+}
+
+.rpbilaordtit:hover
+{
+background-color: #00FFFF;
+}

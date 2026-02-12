@@ -1,0 +1,205 @@
+﻿@import url(http://fonts.googleapis.com/css?family=Roboto:400,700);
+html {
+    overflow-y:scroll;
+}
+body {
+    margin: 0;
+	padding: 0;
+	font-family: 'Roboto', 'Roboto', serif;
+    background: url('../image/sfondoapp.jpg') scroll;
+    background-size:cover;
+    line-height: 1; 
+    
+}
+
+
+#container {
+    
+}
+.buttonclass {
+    background:url(../image/buttonup.png);
+    background-size:cover;
+    width:158px;
+    height:25px; 
+    margin-top: 10px; 
+    margin-left: 12px; 
+    padding-top: 9px; 
+    padding-left: 20px; 
+    color: #FFFFFF;
+    cursor: pointer;
+    float: left;
+    text-align:left;
+}
+.buttonclass:hover {
+    background: url(../image/buttondw.png);
+    background-size:cover;
+}
+.buttonclasssel {
+    background: url(../image/buttonsel.png);
+    background-size:cover;
+    color: gold;
+}
+.butborghireturnclass {
+    background:url(../image/butborghireturn.png);
+    background-size:cover;
+    width:158px;
+    height:25px; 
+    margin-top: 10px; 
+    margin-left: 12px; 
+    padding-top: 9px; 
+    padding-left: 20px; 
+    color: #FFFFFF;
+    cursor: pointer;
+}
+.butborghireturnclass:hover {
+    background: url(../image/butborghireturndw.png);
+    background-size:cover;
+}
+.butgalclass {
+    background:url(../image/tastogallerytop.png);
+    width:140px;
+    height:111px; 
+    cursor: pointer; 
+}
+.butgalclass:hover {
+    background:url(../image/tastogallerytopdw.png);
+
+}
+.butborghiclass {
+    width:100px;
+    height:139px; 
+    margin-top: 10px; 
+    margin-left: 45px; 
+    cursor: pointer;
+    float: left;
+}
+.butborstazioneclass{
+    background: url(../image/btstazione.png);
+}
+.butborstazioneclass:hover {
+    background: url(../image/btstazionedw.png);
+}
+.butborsanroccoclass{
+    background: url(../image/btsanrocco.png);
+}
+.butborsanroccoclass:hover {
+    background: url(../image/btsanroccodw.png);
+}
+.butbordavalclass{
+    background: url(../image/btdaval.png);
+}
+.butbordavalclass:hover {
+    background: url(../image/btdavaldw.png);
+}
+.butborauroraclass{
+    background: url(../image/btaurora.png);
+}
+.butborauroraclass:hover {
+    background: url(../image/btauroradw.png);
+}
+.butborcastelloclass{
+    background: url(../image/btcastello.png);
+}
+.butborcastelloclass:hover {
+    background: url(../image/btcastellodw.png);
+}
+.butborrosellaclass{
+    background: url(../image/btrosella.png); 
+}
+.butborrosellaclass:hover {
+    background: url(../image/btroselladw.png);
+}
+.tumbgallery {
+    width: 100px; 
+    height: 80px; 
+    margin-top: 10px; 
+    margin-left: 8px;
+    cursor:pointer;
+}
+.tastogarclass {
+     position:absolute;
+     top:10px;
+     left:50px; 
+     height:70px;
+     width:260px;
+     cursor:pointer; 
+     background:url(../image/tastogara.png) no-repeat center
+}
+.tastogarclass:hover {
+    background:url(../image/tastogaradw.png) no-repeat center
+}
+.tastoclaclass {
+     position:absolute; 
+     top:10px; 
+     left:310px;  
+     height:70px; 
+     width:405px; 
+     cursor:pointer; 
+     background:url(../image/tastoclassi.png) no-repeat center
+}
+.tastoclaclass:hover {
+    background:url(../image/tastoclassidw.png) no-repeat center
+}
+.tdgare {
+    font-size: large; 
+    padding: 5px 5px 5px 5px;
+}
+.tdvoti {
+    text-align: center;
+}
+#sfotasto {
+    position:absolute; 
+    height:160px;
+    width:910px;
+    background:url(../image/tastosfogara.png) no-repeat
+}
+#divgare {
+    position:absolute;
+    left:30px; 
+    top:90px; 
+    width:860px; 
+    height:650px;
+    overflow-y:scroll; 
+    display:block; 
+}
+#divclassi {
+    position:absolute;
+    left:30px; 
+    top:90px; 
+    width:860px; 
+    height:650px; 
+    overflow-y:no-display; 
+    display:none;
+}
+.tdclassi1 {
+    width: 200px;
+    text-align: left; 
+    font-family: 'Old English Text MT'; 
+    font-size: xx-large; 
+    color: #FF0000;
+    text-shadow: 1px 1px #000000;
+}
+.tdclassi2 {
+    width: 80px; 
+    text-align: center;
+}
+.tdclassi3 {
+    text-align: right; 
+    font-family: 'Old English Text MT'; 
+    font-size: xx-large; 
+    color: #FF0000;
+    text-shadow: 1px 1px #000000; 
+}
+#divwl {
+    position:absolute; 
+    bottom:10px; 
+    width: 950px; 
+    height: 20px; 
+    left: 50%;
+    margin-left: -475px;
+    text-align:center; 
+    padding-top:2px; 
+    background-color: #ffd800; 
+    opacity:0.4; 
+    cursor: pointer; 
+}

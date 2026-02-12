@@ -1,0 +1,584 @@
+.box_titvetrina {
+	background: #a1a9b0 url('../../old/test/web/images/blocco_vetrina_bg.gif');
+	color: #FFFFFF;
+	font-size: 10px;
+	font-family: Tahoma, Verdana, Geneva, Arial, Helvetica, sans-serif;
+}
+.box_titvetrina_sx {
+    background-color: #FFFFFF;
+    background-image: url('../../old/test/web/images/blocco_vetrina_sx.gif');
+    /*height: 16px;*/
+    width: 11px;
+}
+.box_titvetrina_dx {
+    background-color: #FFFFFF;
+    background-image: url('../../old/test/web/images/blocco_vetrina_dx.gif');
+    /*height: 16px;*/
+    width: 11px;
+}
+#vetrina_spot2rob {
+	border-collapse: collapse;
+	border-left: 1px solid #d1dde9;
+	border-right: 1px solid #d1dde9;
+	border-top: none;
+	padding: 0px;
+}
+#vetrina_spot2rob img {
+	border: 0px;
+}
+#vetrina_spot2rob td {
+	vertical-align: top;
+	
+}
+#vetrina_spot2rob .td {
+	margin: 0px;
+	width: 33%;
+
+}
+#vetrina_spot2rob .txt1 {
+	font-size: 9px;
+}
+#vetrina_spot2rob .price {
+	font-size: 12px;
+	font-weight: bold;
+	color: #4a5c6c;
+	text-align: right;
+}
+#vetrina_spot2rob .price_promo {
+	font-size: 12px;
+	font-weight: bold;
+	color: #DD0000;
+	text-align: right;
+}
+#vetrina_spot2rob .acquista {
+	color: #677685;
+	font-size: 13px;
+	font-weight: bold;
+	text-align: right;
+}
+#vetrina_spot2rob .sku {
+	color: white; /*font-weight: bold;*/
+	background-color: #a1a9b0;
+	padding: 6px;
+	margin: 0px;
+}
+th.stdthemebox2 {
+    background-color: #e2a025;
+    background-image: url("../../old/test/web/images/blocco_bg2.gif");
+    background-repeat: repeat;
+    background-attachment: scroll;
+    color: black;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+	padding-left: 4px;
+    text-shadow: white 0px 0px 5px;
+	text-align: left;
+	height: 16px;
+}
+.t2  {background: url("../../old/test/web/images/blocco_bg2.gif") 0 0 repeat-x; width: 100%; margin-top:5px }
+.tt2 {height: 15px; margin-bottom: 0px; margin-left: 5px; font-weight: bold; color: black; font-size: 11px; font-weight: bold;}
+#browserob  {
+	/*width: 100%;*/
+	margin-bottom: 0px;	
+}
+#browserob td {
+	width: 25%;
+	vertical-align: top;
+	border: 1px solid #EEEEEE;
+	padding: 2px;
+}
+#browserob td.evidenzia {
+	background-color: lightgray;
+}
+#browserob .title {
+	color: #666666;
+	background-color: White;
+	font-weight: bold;
+	display: block;
+	padding: 2px 2px 2px 5px;
+}
+#browserob .price_promo {
+    color: red;
+    font-weight: bold;
+}
+/* PAGINA RESULT */
+#resbrowserob  {
+	/*width: 100%;*/
+	margin-bottom: 0px;	
+}
+#resbrowserob td {
+	width: 25%;
+	vertical-align: top;
+	border: 1px solid silver;
+	padding: 2px;
+}
+#resbrowserob td.evidenzia {
+	background-color: lightgray;
+}
+#resbrowserob .title {
+	color: #FFFFFF;
+	background-color: #AAAAAA;
+	display: block;
+	padding: 2px 2px 2px 5px;
+}
+#resbrowserob .price_promo {
+	color: #FF9900;
+	font-weight: bold;
+}
+/* MENU SX */
+#listino_cat2 {
+	/*border: 1px solid #999999;*/
+	border: none;
+	padding: 2px;
+	background-color: #FFFFFF;
+}
+#listino_cat2 .l1 {
+    background: transparent url("../../old/test/web/images/quadratino.gif") no-repeat scroll top left;
+    padding-left: 15px;
+	 border-left: 1px solid #d5e0eb;
+	 border-right: 1px solid #d5e0eb;
+}
+#listino_cat2 .l1red {
+    background: transparent url("../../old/test/web/images/quadratinored.gif") no-repeat scroll top left;
+    padding-left: 15px;
+	 border-left: 1px solid #d5e0eb;
+	 border-right: 1px solid #d5e0eb;
+}
+#listino_cat2 .l1 a{
+	/*color: #333333;*/
+}
+#listino_cat2 .l1b {
+    padding-left: 0px;
+    font-weight: bold;
+	 border-left: 1px solid #d5e0eb;
+	 border-right: 1px solid #d5e0eb;
+}
+#listino_cat2 .l1s {
+	background-color: #7da5ce;
+	border: 1px solid #666666;
+	padding-left: 0px;
+	font-weight: bold;
+}
+#listino_cat2 .l1 :hover {
+	background-color: #0068b1;
+	color: White;
+	display: block;
+}
+#listino_cat2 .l1b :hover, #listino_cat2 .l1s :hover {
+	background-color: #333333;
+	color: White;
+}
+#listino_cat2 .l2 a {
+	background: transparent url("../../old/test/web/images/icchild.gif") no-repeat scroll top left;
+	padding-left: 15px;
+	width: 100%;
+}
+#listino_cat2 .l2  {
+	border-bottom: 1px solid #FFFFFF;
+	border-left: 1px solid #d5e0eb;
+	border-right: 1px solid #d5e0eb;
+}
+#listino_cat2 .l2 :hover {
+	background-color: #0068b1;
+	color: White;
+}
+#listino_cat2 .l1 .occasioni {
+	color: #3399ff;
+}
+#listino_cat2 .l1red .offerta {
+	color: #CC0000;
+}
+#listino_cat2 .l1red .offerta :hover {
+	background-color: #CC0000;
+	color: White;
+	display: block;
+}
+#listino_marche2 {
+	/*border: 1px solid #999999;*/
+	border: none;
+	padding: 2px;
+	background-color: #FFFFFF;
+}
+#listino_marche2 div em {
+    color: silver;
+    font-style: normal;
+}
+#listino_marche2 :hover{
+	background-color: #0068b1;
+	color: White;
+}
+#listino_marche2 .l1 {
+	 border-left: 1px solid #d5e0eb;
+	 border-right: 1px solid #d5e0eb;
+}
+.catfamilyselected2 {
+	font-weight: bold;
+	background-color: #999999;
+	color: white;
+}
+.catselected2 {
+    background-color: #999999;
+	 color: white;
+}
+.box_vetrinarob {
+    border: 1px solid #999999;
+    padding: 2px;
+}
+#listinobottone {
+	border: 1px solid #999999;
+	background-color: #EEEEEE;
+	color: #666666;
+	font-style: normal;
+	font-weight: bold;
+	padding: 2px;
+	font-size: 10px;
+	text-align: left;
+	margin-bottom: 2px;
+}
+/* RESULT LIST */
+#vetrinerob  {
+    width: 100%;
+    margin-bottom: 5px;
+}
+#vetrinerob td {
+    width: 33%;
+    vertical-align: top;
+    border: 1px solid silver;
+    padding: 8px;
+}
+#vetrinerob .sku {
+    color: #666666;
+    font-weight: bold;
+}
+#vetrinerob .price {
+    font-size: 14px;
+}
+#vetrinerob .price_promo {
+    color: red;
+    font-weight: bold;
+    font-size: 14px;
+}
+#vetrinerob .primg {
+    margin-right: 10px;
+}
+#vetrinerob a:hover {
+    color: black;
+}
+#menu2 {
+	background-color: #DDDDDD;
+	font-weight: bold;
+}
+#spazietto {
+	height: 3px;
+	padding-top: 3px;
+}
+.promo_label {
+	margin-top: 5px;
+}
+.whitebutton {
+	color: #666666;
+	cursor: pointer;
+	font-size: 11px;
+	vertical-align: middle;
+	background-color: #EEEEEE;
+	border: 1px solid #666666;
+	padding: 3px;
+	margin-top: 3px;
+	height: 16px;
+	width: 70px;
+	text-align: center;
+	margin-left: 3px;
+	margin-right: 3px;
+}
+.noline a:link {
+	color: #4169E1;
+	cursor: pointer;
+	font-size: 11px;
+	text-decoration: none;
+}
+.orariestivi {
+	color: #A52A2A;
+	font-size: 11px;
+	vertical-align: middle;
+	background-color: #FFD700;
+	border: 1px solid #666666;
+	padding: 2px;
+	text-align: center;
+	font-weight: bold;
+}
+.risparmio {
+	background: #84A70D;
+	color: #FFFFFF;
+	padding: 1px 3px 1px 3px;
+	font-size: 10px;
+	width: 60px;
+	text-align: center;
+}
+.risparmioprice {
+	border: 0px solid #999999;
+	background: #888888;
+	color: #FFFFFF;
+	padding: 1px 3px 1px 3px;
+	font-size: 10px;
+	width: 70px;
+	text-align: center;
+}
+#flypage_notes2 {
+	background-color: #EEEEEE;
+	border: 1px solid #DDDDDD;
+	color: #333333;
+	font-size: 10px;
+	padding: 3px;
+	width: 99%;
+	text-align: center;
+}
+.button2 {
+	border: 1px solid #990000;
+	background-color: #FFFFFF;
+	color: black;
+	padding: 2px;
+	cursor: pointer;
+	height: 30px;
+	vertical-align: middle;
+}
+.corner
+{
+	border: 1px solid #999999;
+	/*background-image: url(../images/topdiv.gif);
+	background-repeat: repeat-x;*/
+}
+
+#bianco
+{
+	color: #728494;
+	background-color: #f3f3f3;
+	padding-left: 3px;
+	padding-bottom: 2px;
+	padding-top: 2px;
+	margin-bottom: 3px;
+}
+
+#greyCCC
+{
+	/*border: 1px solid #CCCCCC;
+	background-image: url(../images/topdiv.gif);
+	background-repeat: repeat-x;*/
+	
+}
+#grey999
+{
+	/*border: 1px solid #CCCCCC;
+	background-image: url(../images/topdiv2.gif);
+	background-repeat: repeat-x;*/
+	color: #708090;
+}
+
+/* F.A.Q. */
+A.faq:link {
+	text-decoration: none;
+	color: #334160;
+	font-weight: ;
+	font-size: 12;
+}
+  A.faq:visited {
+	text-decoration: none;
+	color: #334160;
+	font-weight: ;
+	font-size: 12;
+}
+  A.faq:active {
+	text-decoration: none;
+	color: #334160;
+	font-weight: ;
+	font-size: 12;
+}
+  A.faq:hover {
+	text-decoration: none;
+	color: #4169E1;
+	font-weight: ;
+	font-size: 12;
+}
+  fieldset {
+	width: 100%;
+	padding: 5px;
+	margin: 0;
+	border: 0px;
+	background-color: #FFFFFF;
+	text-align: left;
+}
+  legend {
+	padding: 3px;
+	margin: 0;
+	border-bottom: solid 1px #999999;
+	background-color: #EEEEEE;
+	color: #3D73A2;
+	font-weight: normal;
+	text-align: left;
+}
+	font.msg {
+	font-size: 13px;
+	color: #FFFFFF;
+	font-weight: bold;
+	padding: 2,20,2,20;
+	background-color: #333333;
+	text-align: left;
+}
+	font.new {
+	font-size: 10px;
+	color: #D50000;
+	font-weight: none;
+	text-align: left;
+}
+	font.upd {
+	font-size: 10px;
+	color: #008000;
+	font-weight: none;
+	text-align: left;
+}
+	h3 {
+	margin: 0 0 0 0;
+	color: #85a60f;
+	font-size: 12px;
+	text-align: left;
+}
+/* F.A.Q. end */
+/* stile 2008 dei bottoni del menù superiore "bottonitop" */
+.bg_menu {
+    background: #5c6975 url('../../old/test/web/images/menu/tasti_blu2008.gif') repeat-x 0% 0%;
+    white-space: nowrap;
+    font-size: 11px;
+    vertical-align: middle;
+    text-align: center;
+    height: 22px;
+}
+.bg_menu_bottom {
+    background: #5c6975;
+    white-space: nowrap;
+}
+.bg_menu_sx {
+    background: #5c6975 url('../../old/test/web/images/menu/blu_sx2008.gif') no-repeat 0% 0%;
+    width: 5px;
+    height: 22px;
+}
+.bg_menu_dx {
+    background: #5c6975 url('../../old/test/web/images/menu/blu_dx2008.gif') no-repeat 0% 0%;
+    width: 5px;
+    height: 22px;
+}
+/* stile dei bottoni personalizzati */
+#menu_nvidiashopsx {
+    background: #97C719 url('../../old/test/web/images/nvidia/nvbtl.gif') no-repeat 0% 0%;
+    width: 6px;
+    height: 22px;
+}
+#menu_nvidiashop {
+    background: #97C719 url('../../old/test/web/images/nvidia/nvbtm.gif') repeat-x;
+}
+#menu_nvidiashop a {
+    color: black;
+}
+#menu_nvidiashopdx {
+    background: #97C719 url('../../old/test/web/images/nvidia/nvbtr.gif') no-repeat 0% 0%;
+    width: 6px;
+    height: 22px;
+}
+/* stile dei bottoni personalizzati */
+#menu_amdshopsx {
+	background: #6495ED url('../../old/test/web/images/amd/amdbtl.gif') no-repeat 0% 0%;
+	width: 6px;
+	height: 22px;
+}
+#menu_amdshop {
+    background: #6495ED url('../../old/test/web/images/amd/amdbtm.gif') repeat-x;
+}
+#menu_amdshop a {
+	color: White;
+}
+#menu_amdshopdx {
+    background: #6495ED url('../../old/test/web/images/amd/amdbtr.gif') no-repeat 0% 0%;
+    width: 6px;
+    height: 22px;
+}
+/* stile dei bottoni personalizzati */
+#menu_vaioshopsx {
+	background: #FFFFFF url('../../old/test/web/images/vaio/vaiobtl.gif') no-repeat 0% 0%;
+	width: 6px;
+	height: 22px;
+}
+#menu_vaioshop {
+    background: #FFFFFF url('../../old/test/web/images/vaio/vaiobtm.gif') repeat-x;
+}
+#menu_vaioshop a {
+	color: Black;
+	font-weight: bold;
+}
+#menu_vaioshopdx {
+    background: #FFFFFF url('../../old/test/web/images/vaio/vaiobtr.gif') no-repeat 0% 0%;
+    width: 6px;
+    height: 22px;
+}
+
+
+.bg_menu_filler {
+    width: 20px;
+}
+/* fine stile menù 2008 */
+/* prezzo promo flypage PC */
+.price_promo {
+    color: #CC0000;
+}
+/* form checkout */
+#table_fatturazione {
+    margin: 1px;
+    width: 100%;
+	 border: 3px solid #CCCCCC;
+	 background: #f3f3f3;
+}
+#table_fatturazione th {
+	color: #FFFFFF;
+	text-align: left;
+	border-bottom: 6px solid #CCCCCC;
+	background: #698403;
+	line-height:20px;
+}
+#table_contatto {
+    margin: 1px;
+    width: 100%;
+	 border: 3px solid #CCCCCC;
+	 background: #f3f3f3;
+}
+#table_contatto th {
+	color: #FFFFFF;
+	text-align: left;
+	border-bottom: 6px solid #CCCCCC;
+	background: #698403;
+	line-height:20px;
+}
+#table_indirizzo {
+    margin: 1px;
+    width: 100%;
+	 border: 3px solid #CCCCCC;
+	 background: #f3f3f3;
+}
+#table_indirizzo th {
+	color: #FFFFFF;
+	text-align: left;
+	border-bottom: 6px solid #CCCCCC;
+	background: #698403;
+	line-height:20px;
+}
+
+.inarrivo {
+	color: #46624F;
+	font-size: 10px;
+}
+.box-promoweb {
+	color: #6b3ca8;
+	font-size: 11px;
+	vertical-align: middle;
+	background-color: #FFFFFF;
+	border: 2px solid #6b3ca8;
+	padding: 5px;
+	text-align: center;
+}

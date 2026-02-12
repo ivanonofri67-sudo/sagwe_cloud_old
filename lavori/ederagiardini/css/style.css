@@ -1,0 +1,207 @@
+﻿@import url(http://fonts.googleapis.com/css?family=Roboto:400,700);
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,800,700,600,300);
+@import url(http://fonts.googleapis.com/css?family=Varela+Round);
+
+*, *:focus{outline:0;}
+input:focus, a:focus, buttom:focus, textarea:focus, button:focus{ outline:none;}
+html.noscroll, body.noscroll{overflow-y: hidden !important; overflow-x:hidden !important;}
+body 
+{
+    margin: 0;
+	padding: 0;
+	font-family: 'Roboto', 'Roboto', serif;
+    background-image: none;
+    line-height: 1;
+
+
+}
+h1 {
+    color: #292929;
+    border-bottom: 1px solid #BEBEBE;
+    font-family: 'Open Sans';
+    font-weight: normal;
+    color: #25272b;
+    font-weight: 600;
+    letter-spacing: -1px;
+
+    -webkit-margin-start: 0px;
+ 
+    font-size: 20px; 
+}
+h4 { 
+    margin: 0;
+    float: left; 
+    margin-bottom: 0px;
+    padding-bottom: 12px;
+    font-family: 'varela round';
+    font-weight: 600;
+    line-height: 22px;
+    width: 98%;
+    margin-left: 10px;
+    font-size: 21px;
+    color: #000;
+
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+a {
+    margin: 0; 
+    padding: 0;
+    vertical-align: baseline;
+    background: transparent;
+    color: #292929;
+    text-decoration: none;
+}
+li {
+    display: list-item;
+}
+ul {
+    display: block;
+    list-style-type: disc;
+    -webkit-padding-start: 0px;
+}
+label {
+    display: block;
+    font-size: 13px;
+    padding: 3px 6px;
+    line-height: 15px;
+}
+input[type='checkbox'], input[type='radio'] {
+    -ms-transform: scale(1.2);
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -o-transform: scale(1.2);
+    margin-right: 5px;
+}
+input, select {
+    vertical-align: middle;
+}
+
+#outer-header{
+    background: url(../images/top-bg.png) transparent top center no-repeat;
+    box-sizing: border-box;
+}
+#container {
+    background: #f3f3f3;
+}
+#inner-header {
+    height: 150px;
+    width: 96%;
+    margin: 0 auto;
+    zoom: 1;
+    box-sizing: border-box;
+}
+#logo {
+    width: 274px;
+    margin: 0 auto;
+}
+.menunavtastodivtoptrasp
+{
+     width: 100%; 
+     height: 50px; 
+     top: 150px; 
+     left: 0px; 
+     background-color: #BEBEBE; 
+     position: absolute;
+     opacity:0.5;
+}
+.menunavtastodivtop
+{
+    position: absolute;
+     width: 100%; 
+     height: 50px; 
+     top: 150px; 
+     left: 0px; 
+} 
+.menunavtastodiv
+{ 
+    width: 670px; 
+    height: 50px; 
+    top: 0px; 
+    left: 50px; 
+    position: absolute;
+
+}
+.menunavtasto
+{
+    text-align:center;
+
+    height: 50px; 
+    vertical-align: middle; 
+    line-height: 50px; 
+    color: #FFFFFF; 
+    float: left; 
+    margin-right: 10px; 
+    cursor: pointer;
+
+}
+.menunavtasto:hover
+{
+    border-radius: 5px; 
+    border: 0px solid #52d104; 
+    background-color: #52d104;
+}
+.menunavtastosel
+{
+    border-radius: 5px; 
+    border: 0px solid #52d104; 
+    background-color: #52d104;
+} 
+.menunavtastosub {
+    text-align:left;
+    font-weight: 400;
+    height: 35px; 
+    vertical-align: middle; 
+    line-height: 15px; 
+    color: #FFFFFF; 
+     
+    padding: 5px; 
+    cursor: pointer;
+
+}
+.menunavtastosub:hover
+{
+    border-radius: 5px; 
+    border: 0px solid #52d104; 
+    background-color: #52d104;
+}
+.menunavtastosubdiv {
+    border: 2px solid #BEBEBE; 
+    position: absolute;
+     width: 175px; 
+    height: 230px; 
+    top: 50px; 
+    left: 145px; 
+    background-color: #BEBEBE;
+    display:none;
+}
+.tastofacebook {
+    position: absolute;
+    bottom: 5px; 
+    right:60px; 
+    height: 40px; 
+    width: 40px; 
+    background-image: url('../images/facebook.png'); 
+    background-repeat: no-repeat; 
+    cursor: pointer;
+}
+.tastofacebook:hover { 
+    background-image: url('../images/facebookup.png'); 
+}
+.btservizi {
+    padding: 5px; 
+    position: relative;  
+    height: 50px; 
+    cursor: pointer;
+}
+.btservizi:hover {
+    background-color:#00FF00;
+    color:white;
+}
+.btservizisel {
+    background-color:#00FF00;
+    color:white; 
+} 
+.TXsendred {
+    border:2px solid #FF0000;
+
+}
